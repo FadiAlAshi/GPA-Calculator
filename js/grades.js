@@ -48,16 +48,15 @@ function calculateGPA(event) {
     letter = "F";
   }
 
-  document.getElementById("result").innerHTML =
-    "<h3>Your Result</h3>" +
-    "<p><b>GPA:</b> " +
-    gpa.toFixed(2) +
-    " / 4.0</p>" +
-    "<p><b>Grade:</b> " +
-    letter +
-    "</p>";
+  var msg = "Your GPA: " + gpa.toFixed(2) + " / 4.0\nGrade: " + letter;
 
   if (letter == "A" || letter == "A+") {
-    document.getElementById("successSound").play();
+    var sound = document.getElementById("successSound");
+    sound.play();
+    sound.onended = function () {
+      alert(msg);
+    };
+  } else {
+    alert(msg);
   }
 }
