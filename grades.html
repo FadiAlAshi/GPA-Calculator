@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPA Calculator | Calculate</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <h1 class="logo">GPA Calculator</h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="grades.html" class="active">Calculator</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main>
+      <section class="page-title">
+        <div class="container">
+          <h2 style="display: block">GPA Calculator</h2>
+          <p>Enter your grades to calculate your GPA</p>
+        </div>
+      </section>
+
+      <!-- Grades Form -->
+      <section class="contact-section">
+        <div class="container">
+          <form
+            id="gpaForm"
+            onsubmit="calculateGPA(event)"
+            style="font-size: 15px; border-radius: 10px; text-align: left"
+          >
+            <label for="s1">Introduction to Database:</label>
+            <input type="number" id="s1" min="0" max="100" required />
+
+            <label for="s2">English for Academic Purposes:</label>
+            <input type="number" id="s2" min="0" max="100" required />
+
+            <label for="s3">Fundamentals of Computing:</label>
+            <input type="number" id="s3" min="0" max="100" required />
+
+            <label for="s4">Web Development I:</label>
+            <input type="number" id="s4" min="0" max="100" required />
+
+            <label for="s5">Computer Networking:</label>
+            <input type="number" id="s5" min="0" max="100" required />
+
+            <button type="submit" class="btn" style="margin-top: 15px">
+              Calculate GPA
+            </button>
+          </form>
+
+          <!-- Result -->
+          <div id="result" class="output-box" style="border-radius: 10px"></div>
+        </div>
+      </section>
+
+      <!-- Video -->
+      <section class="video-section">
+        <div class="container">
+          <h2>Tips to Improve Your Grades</h2>
+          <div class="video-wrap" style="border-radius: 8px">
+            <video width="100%" controls>
+              <source src="resources/study-tips.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Audio -->
+    <audio id="successSound">
+      <source src="resources/achievement.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2026 GPA Calculator &nbsp;|&nbsp; Made by: Fadi Al-Ashi (ID:
+          76J26284) &amp; Abdulnasser Al-Shamli (ID: 76J24071)
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/grades.js"></script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPA Calculator | Contact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <h1 class="logo">GPA Calculator</h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="grades.html">Calculator</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main  -->
+    <main>
+      <section class="page-title">
+        <div class="container">
+          <h2 style="display: block">Contact Us</h2>
+          <p>We would love to hear your feedback</p>
+        </div>
+      </section>
+
+      <!-- Contact  -->
+      <section class="contact-section">
+        <div class="container">
+          <form
+            id="contactForm"
+            onsubmit="sendMessage(event)"
+            style="font-size: 15px; border-radius: 10px; text-align: left"
+          >
+            <label for="cName">Full Name:</label>
+            <input type="text" id="cName" required />
+
+            <label for="cEmail">Email:</label>
+            <input type="email" id="cEmail" required />
+
+            <label for="cSubject">Subject:</label>
+            <select id="cSubject">
+              <option value="General Question">General Question</option>
+              <option value="Bug Report">Bug Report</option>
+              <option value="Other">Other</option>
+            </select>
+
+            <label for="cMessage">Your Message:</label>
+            <textarea id="cMessage" rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+
+          <!-- Output area -->
+          <div id="output" class="output-box" style="border-radius: 10px"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2026 GPA Calculator &nbsp;|&nbsp; Made by: Fadi Al-Ashi (ID:
+          76J26284) &amp; Abdulnasser Al-Shamli (ID: 76J24071)
+        </p>
+      </div>
+    </footer>
+  </body>
+  <script src="js/contact.js"></script>
+</html>

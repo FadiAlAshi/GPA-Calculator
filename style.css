@@ -1,0 +1,239 @@
+/* ===== Basic Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 { color: #1e3a6f; }
+
+/* ===== Link Pseudo Classes ===== */
+a:link, a:visited { text-decoration: none; color: #2c5aa0; }
+a:hover { text-decoration: underline; }
+a:active { color: #fbbf24; }
+
+ul, ol { margin-left: 25px; }
+img { max-width: 100%; }
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 0;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: white;
+    padding: 12px 25px;
+    border-bottom: 4px solid #fbbf24;
+    overflow: auto;
+}
+
+header .container { width: 100%; max-width: none; margin: 0; padding: 0; }
+
+.logo { font-size: 24px; color: #1e3a6f; float: left; }
+nav { float: right; }
+nav ul { list-style: none; }
+nav ul li { float: left; margin-left: 4px; }
+
+nav ul li a:link, nav ul li a:visited {
+    color: #1e3a6f;
+    padding: 14px 18px;
+    display: block;
+    font-weight: bold;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: #1e3a6f;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-block;
+    background-color: #2c5aa0;
+    color: white;
+    padding: 11px 24px;
+    border: 2px solid #2c5aa0;
+    border-radius: 6px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.btn-light { background-color: white; color: #2c5aa0; }
+.btn-gold { background-color: #fbbf24; color: #1e3a6f; border-color: #fbbf24; }
+
+.btn:hover {
+    background-color: #1e3a6f;
+    border-color: #1e3a6f;
+    color: white;
+    text-decoration: none;
+}
+
+.btn-light:hover {
+    background-color: #e6eef9;
+    color: #1e3a6f;
+}
+
+.btn-gold:hover {
+    background-color: #f59e0b;
+    border-color: #f59e0b;
+}
+
+/* ===== Hero / Page Title / Contact ===== */
+.hero, .page-title, .contact-section {
+    background-color: #1e3a6f;
+    color: white;
+    text-align: center;
+}
+
+.hero { padding: 80px 0 60px; border-bottom: 6px solid #fbbf24; }
+.page-title { padding: 50px 0; border-bottom: 5px solid #fbbf24; }
+.contact-section { padding: 50px 0; }
+
+.hero h2 { font-size: 56px; color: #fbbf24; text-transform: uppercase; margin-bottom: 20px; }
+.hero-text { margin: 0 auto 30px; max-width: 650px; }
+
+.page-title h2 {
+    width: fit-content;
+    margin: 0 auto 18px;
+    font-size: 38px;
+    color: #fbbf24;
+    text-transform: uppercase;
+}
+
+/* ===== Sections ===== */
+section { padding: 45px 0; }
+
+section h2 {
+    margin-bottom: 18px;
+    font-size: 28px;
+    border-bottom: 3px solid #fbbf24;
+    padding-bottom: 6px;
+    display: inline-block;
+}
+
+/* ===== Cards ===== */
+.cards { text-align: center; margin-top: 25px; }
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    width: 30%;
+    margin: 1%;
+}
+
+/* ===== Tips ===== */
+.tips { background-color: white; }
+
+.tips ol {
+    background-color: #f8faff;
+    border-left: 5px solid #2c5aa0;
+    padding: 15px 15px 15px 45px;
+}
+
+/* ===== Calendar & Video ===== */
+.calendar-wrap, .video-wrap {
+    border: 2px solid #2c5aa0;
+    background-color: white;
+    padding: 4px;
+}
+
+.video-wrap { max-width: 750px; margin: 0 auto; }
+
+/* ===== Timer ===== */
+.timer-buttons { text-align: center; margin-bottom: 25px; }
+
+.timer-box {
+    background-color: white;
+    border: 3px solid #2c5aa0;
+    padding: 40px;
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.timer-box h1 { font-size: 84px; margin-bottom: 20px; }
+
+.info-section { background-color: white; }
+
+/* ===== Forms ===== */
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #1e3a6f;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+}
+
+/* ===== Tables ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+table th, table td { padding: 11px; border: 1px solid #ddd; text-align: left; }
+table th { background-color: #1e3a6f; color: white; text-transform: uppercase; }
+
+/* ===== Contact form ===== */
+.contact-section form {
+    background-color: white;
+    padding: 35px;
+    border-top: 5px solid #fbbf24;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.contact-section .btn {
+    background-color: #1e3a6f;
+    border-color: #1e3a6f;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* ===== Output Box ===== */
+.output-box {
+    max-width: 650px;
+    margin: 25px auto 0;
+    background-color: white;
+    color: #333;
+    border-top: 5px solid #fbbf24;
+    padding: 25px 30px;
+}
+
+.output-box:empty { display: none; }
+.output-box h3 { margin-bottom: 12px; text-align: center; }
+.output-box p { border-bottom: 1px dashed #eee; padding-bottom: 6px; }
+
+/* ===== Footer ===== */
+footer {
+    background-color: #0f2347;
+    color: white;
+    padding: 22px 0;
+    text-align: center;
+    border-top: 4px solid #fbbf24;
+}
