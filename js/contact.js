@@ -2,6 +2,9 @@
 function sendMessage(event) {
     event.preventDefault();
 
+    var ok = confirm("Are you sure you want to send this message?");
+    if (!ok) return;
+
     var name = document.getElementById("cName").value;
     var email = document.getElementById("cEmail").value;
     var subject = document.getElementById("cSubject").value;
